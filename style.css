@@ -1,0 +1,112 @@
+/* Basic */
+body{
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    margin:0;
+    transition: background 0.3s, color 0.3s;
+}
+
+header{
+    background: rebeccapurple;
+    color:white;
+    text-align:center;
+    padding:20px;
+    position: relative;
+}
+
+header button{
+    position: absolute;
+    right:20px;
+    top:20px;
+    padding:5px 10px;
+    cursor:pointer;
+}
+
+/* Container */
+.container{
+    max-width:400px;
+    margin:40px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Input */
+.input-task{
+    display:flex;
+    margin-bottom:20px;
+}
+
+.input-task input{
+    flex:1;
+    padding:10px;
+    font-size:16px;
+    border:1px solid #ccc;
+    border-radius:5px 0 0 5px;
+}
+
+.input-task button{
+    padding:10px;
+    background:#4CAF50;
+    color:white;
+    border:none;
+    cursor:pointer;
+    border-radius:0 5px 5px 0;
+}
+
+/* Task */
+.task{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:10px;
+    border-bottom:1px solid #ddd;
+    font-size:18px;
+}
+
+.task input[type="checkbox"]{
+    margin-right:10px;
+}
+
+.task button{
+    background:red;
+    color:white;
+    border:none;
+    padding:5px 8px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+/* Dark Mode */
+body.dark-mode{
+    background:#121212;
+    color:#e0e0e0;
+}
+
+body.dark-mode .container{
+    background:#1e1e1e;
+    box-shadow:none;
+}
+
+body.dark-mode .input-task input{
+    background:#333;
+    color:white;
+    border:1px solid #555;
+}
+
+body.dark-mode .input-task button{
+    background:#2196F3;
+}
+
+body.dark-mode .task button{
+    background:#f44336;
+}
+
+/* Responsive */
+@media(max-width:450px){
+    .container{
+        margin:20px;
+        width:90%;
+    }
+}
